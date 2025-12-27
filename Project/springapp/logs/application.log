@@ -1,0 +1,129 @@
+2025-12-27T07:23:08.083Z  INFO 5414 --- [main] c.e.springapp.SpringappApplicationTests  : Starting SpringappApplicationTests using Java 17.0.17 with PID 5414 (started by coder in /home/coder/project/workspace/springapp)
+2025-12-27T07:23:08.084Z  INFO 5414 --- [main] c.e.springapp.SpringappApplicationTests  : No active profile set, falling back to 1 default profile: "default"
+2025-12-27T07:23:08.672Z  INFO 5414 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-12-27T07:23:08.723Z  INFO 5414 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 43 ms. Found 5 JPA repository interfaces.
+2025-12-27T07:23:08.972Z  INFO 5414 --- [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-12-27T07:23:09.007Z  INFO 5414 --- [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.36.Final
+2025-12-27T07:23:09.030Z  INFO 5414 --- [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-12-27T07:23:09.204Z  INFO 5414 --- [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-12-27T07:23:09.231Z  INFO 5414 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-12-27T07:23:09.353Z  INFO 5414 --- [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:testdb user=SA
+2025-12-27T07:23:09.354Z  INFO 5414 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-12-27T07:23:09.370Z  WARN 5414 --- [main] org.hibernate.orm.deprecation            : HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-12-27T07:23:09.387Z  INFO 5414 --- [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 2.3.232
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-12-27T07:23:10.008Z  INFO 5414 --- [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-12-27T07:23:10.048Z  INFO 5414 --- [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-12-27T07:23:10.394Z  WARN 5414 --- [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-12-27T07:23:10.658Z  INFO 5414 --- [main] o.s.b.a.h2.H2ConsoleAutoConfiguration    : H2 console available at '/h2-console'. Database available at 'jdbc:h2:mem:testdb'
+2025-12-27T07:23:10.710Z  INFO 5414 --- [main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2025-12-27T07:23:10.710Z  INFO 5414 --- [main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2025-12-27T07:23:10.712Z  INFO 5414 --- [main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 1 ms
+2025-12-27T07:23:10.741Z  INFO 5414 --- [main] c.e.springapp.SpringappApplicationTests  : Started SpringappApplicationTests in 2.924 seconds (process running for 3.656)
+2025-12-27T07:23:11.682Z  INFO 5414 --- [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-12-27T07:23:11.688Z  INFO 5414 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2025-12-27T07:23:11.689Z  INFO 5414 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2025-12-27T07:31:30.863Z  INFO 10289 --- [main] c.e.springapp.SpringappApplicationTests  : Starting SpringappApplicationTests using Java 17.0.17 with PID 10289 (started by coder in /home/coder/project/workspace/springapp)
+2025-12-27T07:31:30.864Z  INFO 10289 --- [main] c.e.springapp.SpringappApplicationTests  : No active profile set, falling back to 1 default profile: "default"
+2025-12-27T07:31:31.344Z  INFO 10289 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-12-27T07:31:31.389Z  INFO 10289 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 38 ms. Found 5 JPA repository interfaces.
+2025-12-27T07:31:31.627Z  INFO 10289 --- [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-12-27T07:31:31.671Z  INFO 10289 --- [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.36.Final
+2025-12-27T07:31:31.692Z  INFO 10289 --- [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-12-27T07:31:31.857Z  INFO 10289 --- [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-12-27T07:31:31.886Z  INFO 10289 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-12-27T07:31:32.010Z  INFO 10289 --- [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:testdb user=SA
+2025-12-27T07:31:32.012Z  INFO 10289 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-12-27T07:31:32.028Z  WARN 10289 --- [main] org.hibernate.orm.deprecation            : HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-12-27T07:31:32.045Z  INFO 10289 --- [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 2.3.232
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-12-27T07:31:32.623Z  INFO 10289 --- [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-12-27T07:31:32.665Z  INFO 10289 --- [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-12-27T07:31:32.987Z  WARN 10289 --- [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-12-27T07:31:33.264Z  INFO 10289 --- [main] o.s.b.a.h2.H2ConsoleAutoConfiguration    : H2 console available at '/h2-console'. Database available at 'jdbc:h2:mem:testdb'
+2025-12-27T07:31:33.314Z  INFO 10289 --- [main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2025-12-27T07:31:33.314Z  INFO 10289 --- [main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2025-12-27T07:31:33.315Z  INFO 10289 --- [main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 0 ms
+2025-12-27T07:31:33.336Z  INFO 10289 --- [main] c.e.springapp.SpringappApplicationTests  : Started SpringappApplicationTests in 2.718 seconds (process running for 3.448)
+2025-12-27T07:31:34.351Z  INFO 10289 --- [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-12-27T07:31:34.357Z  INFO 10289 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2025-12-27T07:31:34.358Z  INFO 10289 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2025-12-27T07:43:12.350Z  INFO 15751 --- [main] c.e.springapp.SpringappApplicationTests  : Starting SpringappApplicationTests using Java 17.0.17 with PID 15751 (started by coder in /home/coder/project/workspace/springapp)
+2025-12-27T07:43:12.351Z  INFO 15751 --- [main] c.e.springapp.SpringappApplicationTests  : No active profile set, falling back to 1 default profile: "default"
+2025-12-27T07:43:13.010Z  INFO 15751 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-12-27T07:43:13.064Z  INFO 15751 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 47 ms. Found 5 JPA repository interfaces.
+2025-12-27T07:43:13.486Z  INFO 15751 --- [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-12-27T07:43:13.516Z  INFO 15751 --- [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.36.Final
+2025-12-27T07:43:13.536Z  INFO 15751 --- [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-12-27T07:43:13.720Z  INFO 15751 --- [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-12-27T07:43:13.739Z  INFO 15751 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-12-27T07:43:13.866Z  INFO 15751 --- [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:testdb user=SA
+2025-12-27T07:43:13.868Z  INFO 15751 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-12-27T07:43:13.884Z  WARN 15751 --- [main] org.hibernate.orm.deprecation            : HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-12-27T07:43:13.901Z  INFO 15751 --- [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 2.3.232
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-12-27T07:43:14.494Z  INFO 15751 --- [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-12-27T07:43:14.535Z  INFO 15751 --- [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-12-27T07:43:15.109Z  WARN 15751 --- [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-12-27T07:43:15.396Z  INFO 15751 --- [main] o.s.b.a.h2.H2ConsoleAutoConfiguration    : H2 console available at '/h2-console'. Database available at 'jdbc:h2:mem:testdb'
+2025-12-27T07:43:15.473Z  INFO 15751 --- [main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2025-12-27T07:43:15.473Z  INFO 15751 --- [main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2025-12-27T07:43:15.474Z  INFO 15751 --- [main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 0 ms
+2025-12-27T07:43:15.497Z  INFO 15751 --- [main] c.e.springapp.SpringappApplicationTests  : Started SpringappApplicationTests in 3.49 seconds (process running for 4.925)
+2025-12-27T07:43:16.058Z  INFO 15751 --- [main] com.examly.springapp.aop.LoggingAspect   : Hiih
+2025-12-27T07:43:16.156Z  INFO 15751 --- [main] com.examly.springapp.aop.LoggingAspect   : Hello
+2025-12-27T07:43:16.212Z  INFO 15751 --- [main] com.examly.springapp.aop.LoggingAspect   : Hiih
+2025-12-27T07:43:16.238Z  INFO 15751 --- [main] com.examly.springapp.aop.LoggingAspect   : Hello
+2025-12-27T07:43:16.266Z  INFO 15751 --- [main] com.examly.springapp.aop.LoggingAspect   : Hiih
+2025-12-27T07:43:16.269Z  INFO 15751 --- [main] com.examly.springapp.aop.LoggingAspect   : Hello
+2025-12-27T07:43:16.276Z  INFO 15751 --- [main] com.examly.springapp.aop.LoggingAspect   : Hiih
+2025-12-27T07:43:16.282Z  INFO 15751 --- [main] com.examly.springapp.aop.LoggingAspect   : Hello
+2025-12-27T07:43:16.287Z  INFO 15751 --- [main] com.examly.springapp.aop.LoggingAspect   : Hiih
+2025-12-27T07:43:16.296Z  INFO 15751 --- [main] com.examly.springapp.aop.LoggingAspect   : Hello
+2025-12-27T07:43:16.302Z  INFO 15751 --- [main] com.examly.springapp.aop.LoggingAspect   : Hiih
+2025-12-27T07:43:16.303Z  INFO 15751 --- [main] com.examly.springapp.aop.LoggingAspect   : Hello
+2025-12-27T07:43:16.308Z  INFO 15751 --- [main] com.examly.springapp.aop.LoggingAspect   : Hiih
+2025-12-27T07:43:16.310Z  INFO 15751 --- [main] com.examly.springapp.aop.LoggingAspect   : Hello
+2025-12-27T07:43:16.315Z  INFO 15751 --- [main] com.examly.springapp.aop.LoggingAspect   : Hiih
+2025-12-27T07:43:16.316Z  INFO 15751 --- [main] com.examly.springapp.aop.LoggingAspect   : Hello
+2025-12-27T07:43:16.321Z  INFO 15751 --- [main] com.examly.springapp.aop.LoggingAspect   : Hiih
+2025-12-27T07:43:16.323Z  INFO 15751 --- [main] com.examly.springapp.aop.LoggingAspect   : Hello
+2025-12-27T07:43:16.329Z  INFO 15751 --- [main] com.examly.springapp.aop.LoggingAspect   : Hiih
+2025-12-27T07:43:16.332Z  INFO 15751 --- [main] com.examly.springapp.aop.LoggingAspect   : Hello
+2025-12-27T07:43:16.338Z  INFO 15751 --- [main] com.examly.springapp.aop.LoggingAspect   : Hiih
+2025-12-27T07:43:16.343Z  INFO 15751 --- [main] com.examly.springapp.aop.LoggingAspect   : Hello
+2025-12-27T07:43:16.350Z  INFO 15751 --- [main] com.examly.springapp.aop.LoggingAspect   : Hiih
+2025-12-27T07:43:16.352Z  INFO 15751 --- [main] com.examly.springapp.aop.LoggingAspect   : Hello
+2025-12-27T07:43:16.357Z  INFO 15751 --- [main] com.examly.springapp.aop.LoggingAspect   : Hiih
+2025-12-27T07:43:16.361Z  INFO 15751 --- [main] com.examly.springapp.aop.LoggingAspect   : Hello
+2025-12-27T07:43:16.366Z  INFO 15751 --- [main] com.examly.springapp.aop.LoggingAspect   : Hiih
+2025-12-27T07:43:16.368Z  INFO 15751 --- [main] com.examly.springapp.aop.LoggingAspect   : Hello
+2025-12-27T07:43:16.374Z  INFO 15751 --- [main] com.examly.springapp.aop.LoggingAspect   : Hiih
+2025-12-27T07:43:16.377Z  INFO 15751 --- [main] com.examly.springapp.aop.LoggingAspect   : Hello
+2025-12-27T07:43:16.381Z  INFO 15751 --- [main] com.examly.springapp.aop.LoggingAspect   : Hiih
+2025-12-27T07:43:16.383Z  INFO 15751 --- [main] com.examly.springapp.aop.LoggingAspect   : Hello
+2025-12-27T07:43:16.388Z  INFO 15751 --- [main] com.examly.springapp.aop.LoggingAspect   : Hiih
+2025-12-27T07:43:16.390Z  INFO 15751 --- [main] com.examly.springapp.aop.LoggingAspect   : Hello
+2025-12-27T07:43:16.395Z  INFO 15751 --- [main] com.examly.springapp.aop.LoggingAspect   : Hiih
+2025-12-27T07:43:16.410Z  INFO 15751 --- [main] com.examly.springapp.aop.LoggingAspect   : Hello
+2025-12-27T07:43:16.463Z  INFO 15751 --- [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-12-27T07:43:16.468Z  INFO 15751 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2025-12-27T07:43:16.470Z  INFO 15751 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.

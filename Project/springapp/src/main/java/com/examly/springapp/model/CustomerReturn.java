@@ -1,0 +1,75 @@
+package com.examly.springapp.model;
+
+import jakarta.persistence.Entity;
+import jakarta.persistence.Id;
+import jakarta.persistence.GeneratedValue;
+import jakarta.persistence.GenerationType;
+import jakarta.persistence.ManyToOne;
+import jakarta.persistence.JoinColumn;
+import com.fasterxml.jackson.annotation.JsonFormat;
+import java.time.LocalDateTime;
+
+@Entity
+public class CustomerReturn {
+    @Id
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
+    private Long customerReturnId;
+    
+    @JsonFormat(pattern = "yyyy-MM-dd'T'HH:mm:ss")
+    private LocalDateTime returnDate;
+    private Integer quantity;
+    private String reason;
+    
+    @ManyToOne
+    @JoinColumn(name = "product_id")
+    private Product product;
+
+    public CustomerReturn() {}
+
+    public CustomerReturn(LocalDateTime returnDate, Integer quantity, String reason, Product product) {
+        this.returnDate = returnDate;
+        this.quantity = quantity;
+        this.reason = reason;
+        this.product = product;
+    }
+
+    public Long getCustomerReturnId() {
+        return customerReturnId;
+    }
+
+    public void setCustomerReturnId(Long customerReturnId) {
+        this.customerReturnId = customerReturnId;
+    }
+
+    public LocalDateTime getReturnDate() {
+        return returnDate;
+    }
+
+    public void setReturnDate(LocalDateTime returnDate) {
+        this.returnDate = returnDate;
+    }
+
+    public Integer getQuantity() {
+        return quantity;
+    }
+
+    public void setQuantity(Integer quantity) {
+        this.quantity = quantity;
+    }
+
+    public String getReason() {
+        return reason;
+    }
+
+    public void setReason(String reason) {
+        this.reason = reason;
+    }
+
+    public Product getProduct() {
+        return product;
+    }
+
+    public void setProduct(Product product) {
+        this.product = product;
+    }
+}
